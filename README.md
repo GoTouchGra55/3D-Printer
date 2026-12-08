@@ -28,6 +28,10 @@ Featuring a build volume of 220 × 220 × 220 mm, the design prioritizes structu
 
 > Double-check polarity of capacitors and power input before powering the board. Otherwise you've made a fancy bomb :D
 
+## Note
+
+> This was originally designed to be used with a custom VULKAN-MK1 board I made previously. So, the CAD enclosure may be incorrect for your preferred board. I will be making VULKAN-MK2 in the future. After that I will rework this repo and add links to all the components used together along with the corrected CAD.
+
 ## License
 
 Released under the [MIT License](/LICENSE).
