@@ -16,7 +16,7 @@ Featuring a build volume of 220 × 220 × 220 mm, the design prioritizes structu
 
 # Design
 
-<img width="541" height="500" alt="image" src="https://github.com/user-attachments/assets/034b2174-cf2a-4f77-9120-7207f2b2f5b7" />
+<img width="522" height="519" alt="image" src="https://github.com/user-attachments/assets/8236b499-7eff-4a57-bf40-7f77be89cf1d" />
 
 ### CAD: [View the Onshape Assembly](https://cad.onshape.com/documents/814f00a96625afa50641f377/w/3e92eb25b0f4f9822f646899/e/8a291471b400e028a3a64fde?renderMode=0&uiState=6b14fc8258b78121d1cb6ff0)
 
