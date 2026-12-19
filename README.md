@@ -48,6 +48,7 @@ Featuring a build volume of 220 × 220 × 220 mm, the design prioritizes structu
 Also see [BOM](BOM.csv)
 
 > Linear rods are super expensive in Nepal due to import taxes imposed on them. I can't really source them otherwise. So, the listed price is the most optimized the BOM can be. It can't go lower than this.
+> I also already have all the parts. So, this is merely a BOM for people wanting to utilize my design. I don't the funds.
 
 ## Note
 
